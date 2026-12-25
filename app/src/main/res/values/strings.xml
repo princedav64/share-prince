@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Pro Prince</string>
+    <string name="app_subtitle">Proxy, File Share &amp; Zero-ADB Screen Mirror</string>
+    <string name="status_running">Running</string>
+    <string name="status_stopped">Stopped</string>
+    <string name="toggle_proxy_desc">Start or stop Pro Prince proxy, file share, and mirror server</string>
+    <string name="label_live_traffic">LIVE TRAFFIC &amp; SPEED</string>
+    <string name="label_local_ip">ACTIVE LOCAL IPv4 (HOTSPOT / WI-FI)</string>
+    <string name="label_file_share_url">WEB DASHBOARD URL (MIRROR + FILES)</string>
+    <string name="label_mirror_card">ZERO-ADB SCREEN MIRROR &amp; REMOTE TOUCH</string>
+    <string name="label_file_share_card">FILE SHARE &amp; 4-DIGIT PIN SECURITY</string>
+    <string name="action_refresh">Refresh IP</string>
+    <string name="action_copy_share_url">Copy URL</string>
+    <string name="action_save_pin">Save PIN</string>
+    <string name="action_pick_files">Pick Files to Share</string>
+    <string name="action_grant_all_files">Grant All Files Access (Browse Phone)</string>
+    <string name="action_all_files_granted">All Files Access Granted ✓</string>
+    <string name="action_start_mirror">Start Screen Mirror</string>
+    <string name="action_stop_mirror">Stop Screen Mirror</string>
+    <string name="action_accessibility_settings">Enable Remote Touch (Accessibility)</string>
+    <string name="action_accessibility_enabled">Remote Touch Enabled ✓</string>
+    <string name="accessibility_service_label">Pro Prince Remote Touch</string>
+    <string name="accessibility_service_desc">Allows Pro Prince to perform taps, swipes, scrolls, and navigation buttons (Back, Home, Recents) when you control your phone from your local PIN-protected browser dashboard.</string>
+</resources>
